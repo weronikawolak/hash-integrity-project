@@ -1,0 +1,4 @@
+Manifest utworzony poprawnie.
+Liczba plikow: 2210
+Zapisano do: results/manifest_seq_benchmark.json
+REAL=4.32 USER=4.03 SYS=0.29

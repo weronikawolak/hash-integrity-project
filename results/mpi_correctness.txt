@@ -1,0 +1,1 @@
+Files results/manifest_seq_benchmark.json and results/manifest_mpi_2.json are identical

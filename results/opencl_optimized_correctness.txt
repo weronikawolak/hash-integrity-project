@@ -1,0 +1,1 @@
+Files results/manifest_seq_benchmark.json and results/manifest_opencl_optimized.json are identical

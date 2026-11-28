@@ -1,0 +1,35 @@
+empty_directory           | sequential       | PASS
+empty_directory           | omp_static       | PASS
+empty_directory           | omp_dynamic      | PASS
+empty_directory           | mpi              | PASS
+empty_directory           | opencl_original  | PASS
+empty_directory           | opencl_grouped   | PASS
+empty_files               | sequential       | PASS
+empty_files               | omp_static       | PASS
+empty_files               | omp_dynamic      | PASS
+empty_files               | mpi              | PASS
+empty_files               | opencl_original  | PASS
+empty_files               | opencl_grouped   | PASS
+padding_boundaries        | sequential       | PASS
+padding_boundaries        | omp_static       | PASS
+padding_boundaries        | omp_dynamic      | PASS
+padding_boundaries        | mpi              | PASS
+padding_boundaries        | opencl_original  | PASS
+padding_boundaries        | opencl_grouped   | PASS
+nested_binary_unicode     | sequential       | PASS
+nested_binary_unicode     | omp_static       | PASS
+nested_binary_unicode     | omp_dynamic      | PASS
+nested_binary_unicode     | mpi              | PASS
+nested_binary_unicode     | opencl_original  | PASS
+nested_binary_unicode     | opencl_grouped   | PASS
+
+=== SAME SIZE MODIFICATION ===
+sequential       | PASS
+openmp           | PASS
+mpi              | PASS
+opencl           | PASS
+
+=== FINAL TEST SUMMARY ===
+Passed: 28
+Failed: 0
+Total:  28

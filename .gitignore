@@ -1,0 +1,16 @@
+build/
+datasets/benchmark/
+datasets/shuffled/
+tests/random10mb.bin
+
+__pycache__/
+*.pyc
+*.o
+*.so
+
+.vscode/
+.idea/
+
+results/final_temp_manifest.json
+results/mpi_raw_partial.csv
+results/mpi_benchmark_partial.txt

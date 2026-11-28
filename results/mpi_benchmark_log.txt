@@ -1,0 +1,25 @@
+MPI: 1 processes - warm-up
+MPI: p=1 run=1/5 compute=3.4952s total=3.5097s wall=3.8739s
+MPI: p=1 run=2/5 compute=3.5227s total=3.5317s wall=3.9068s
+MPI: p=1 run=3/5 compute=3.9344s total=3.9427s wall=4.3800s
+MPI: p=1 run=4/5 compute=3.9725s total=3.9826s wall=4.3878s
+MPI: p=1 run=5/5 compute=3.7108s total=3.7209s wall=4.1110s
+MPI: 2 processes - warm-up
+MPI: p=2 run=1/5 compute=2.2445s total=2.2599s wall=2.6784s
+MPI: p=2 run=2/5 compute=2.3061s total=2.3154s wall=2.7029s
+MPI: p=2 run=3/5 compute=2.3844s total=2.4000s wall=2.7886s
+MPI: p=2 run=4/5 compute=2.5878s total=2.6071s wall=3.0240s
+MPI: p=2 run=5/5 compute=2.5495s total=2.5609s wall=2.9738s
+MPI: 4 processes - warm-up
+MPI: p=4 run=1/5 compute=1.6880s total=1.7021s wall=2.1827s
+MPI: p=4 run=2/5 compute=1.8395s total=1.8509s wall=2.3123s
+MPI: p=4 run=3/5 compute=1.8957s total=1.9585s wall=2.4489s
+MPI: p=4 run=4/5 compute=1.9713s total=1.9839s wall=2.5919s
+MPI: p=4 run=5/5 compute=1.9909s total=2.0039s wall=2.4542s
+MPI: 8 processes - warm-up
+MPI: p=8 run=1/5 compute=2.0010s total=2.0202s wall=2.5609s
+MPI: p=8 run=2/5 compute=1.7524s total=1.7705s wall=2.3316s
+MPI: p=8 run=3/5 compute=1.5435s total=1.5613s wall=2.1497s
+MPI: p=8 run=4/5 compute=1.5175s total=1.5325s wall=2.1044s
+MPI: p=8 run=5/5 compute=1.8642s total=1.8819s wall=2.4252s
+Zapisano: results/mpi_raw.csv

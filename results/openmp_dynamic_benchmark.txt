@@ -1,0 +1,32 @@
+=== DYNAMIC threads=1 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 1
+Schedule: dynamic
+Czas obliczen: 4.12542 s
+Czas calkowity: 4.13247 s
+
+=== DYNAMIC threads=2 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 2
+Schedule: dynamic
+Czas obliczen: 2.4514 s
+Czas calkowity: 2.45994 s
+
+=== DYNAMIC threads=4 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 4
+Schedule: dynamic
+Czas obliczen: 1.6119 s
+Czas calkowity: 1.61983 s
+
+=== DYNAMIC threads=8 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 8
+Schedule: dynamic
+Czas obliczen: 1.44649 s
+Czas calkowity: 1.46252 s
+

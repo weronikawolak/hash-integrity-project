@@ -1,0 +1,76 @@
+=== sequential ===
+[OK] bin/random.bin
+[MISSING] docs/test.txt
+[OK] empty.bin
+[MODIFIED] hello.txt
+[NEW] new_file.txt
+
+=== PODSUMOWANIE ===
+OK:        2
+Modified:  1
+Missing:   1
+New:       1
+
+Implementation: sequential
+Czas manifestu: 0.006960 s
+Czas porownania: 0.000022 s
+Czas weryfikacji: 0.008283 s
+Exit code: 2
+
+=== openmp ===
+[OK] bin/random.bin
+[MISSING] docs/test.txt
+[OK] empty.bin
+[MODIFIED] hello.txt
+[NEW] new_file.txt
+
+=== PODSUMOWANIE ===
+OK:        2
+Modified:  1
+Missing:   1
+New:       1
+
+Implementation: openmp
+Czas manifestu: 0.004513 s
+Czas porownania: 0.000019 s
+Czas weryfikacji: 0.005493 s
+Exit code: 2
+
+=== mpi ===
+[OK] bin/random.bin
+[MISSING] docs/test.txt
+[OK] empty.bin
+[MODIFIED] hello.txt
+[NEW] new_file.txt
+
+=== PODSUMOWANIE ===
+OK:        2
+Modified:  1
+Missing:   1
+New:       1
+
+Implementation: mpi
+Czas manifestu: 0.881947 s
+Czas porownania: 0.000020 s
+Czas weryfikacji: 0.883157 s
+Exit code: 2
+
+=== opencl ===
+[OK] bin/random.bin
+[MISSING] docs/test.txt
+[OK] empty.bin
+[MODIFIED] hello.txt
+[NEW] new_file.txt
+
+=== PODSUMOWANIE ===
+OK:        2
+Modified:  1
+Missing:   1
+New:       1
+
+Implementation: opencl
+Czas manifestu: 0.117939 s
+Czas porownania: 0.000024 s
+Czas weryfikacji: 0.119052 s
+Exit code: 2
+

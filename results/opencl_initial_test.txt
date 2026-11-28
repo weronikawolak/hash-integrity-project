@@ -1,0 +1,14 @@
+GPU: Intel(R) Graphics [0x3ea0]
+Pliki: 4
+Bajty: 102422
+Batche: 1
+Local size: 32
+Grouping: original
+Czas grupowania: 0.000000 s
+Czas pakowania: 0.002013 s
+Czas upload: 0.002532 s
+Czas kernela: 0.040330 s
+Czas download: 0.000133 s
+Czas przetwarzania: 0.054186 s
+Czas calkowity: 0.588117 s
+Manifest zapisany: results/manifest_opencl_test.json

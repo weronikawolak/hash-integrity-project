@@ -1,0 +1,21 @@
+=== MPI processes=1 ===
+Manifest MPI utworzony poprawnie.
+Pliki: 2210
+Procesy: 1
+Czas obliczen: 7.39914 s
+Czas calkowity: 7.41172 s
+
+=== MPI processes=2 ===
+Manifest MPI utworzony poprawnie.
+Pliki: 2210
+Procesy: 2
+Czas obliczen: 2.94251 s
+Czas calkowity: 2.95587 s
+
+=== MPI processes=4 ===
+Manifest MPI utworzony poprawnie.
+Pliki: 2210
+Procesy: 4
+Czas obliczen: 1.84025 s
+Czas calkowity: 1.86031 s
+

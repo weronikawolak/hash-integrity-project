@@ -1,0 +1,32 @@
+=== STATIC threads=1 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 1
+Schedule: static
+Czas obliczen: 4.49751 s
+Czas calkowity: 4.50594 s
+
+=== STATIC threads=2 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 2
+Schedule: static
+Czas obliczen: 3.83706 s
+Czas calkowity: 3.84661 s
+
+=== STATIC threads=4 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 4
+Schedule: static
+Czas obliczen: 3.69336 s
+Czas calkowity: 3.70065 s
+
+=== STATIC threads=8 ===
+Manifest utworzony poprawnie.
+Pliki: 2210
+Watki: 8
+Schedule: static
+Czas obliczen: 3.35634 s
+Czas calkowity: 3.36605 s
+

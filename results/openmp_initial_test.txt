@@ -1,0 +1,15 @@
+=== OPENMP STATIC - 2 THREADS ===
+Manifest utworzony poprawnie.
+Pliki: 4
+Watki: 2
+Schedule: static
+Czas obliczen: 0.000879099 s
+Czas calkowity: 0.0011041 s
+
+=== OPENMP DYNAMIC - 2 THREADS ===
+Manifest utworzony poprawnie.
+Pliki: 4
+Watki: 2
+Schedule: dynamic
+Czas obliczen: 0.0010963 s
+Czas calkowity: 0.0013033 s

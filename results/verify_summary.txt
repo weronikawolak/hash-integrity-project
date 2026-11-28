@@ -1,0 +1,6 @@
+openmp_dynamic   time=1.051047s speedup=3.315 PASS
+mpi              time=2.353663s speedup=1.480 PASS
+openmp_static    time=3.148210s speedup=1.107 PASS
+sequential       time=3.484470s speedup=1.000 PASS
+opencl           time=58.137029s speedup=0.060 PASS
+Zapisano results/verify_summary.csv

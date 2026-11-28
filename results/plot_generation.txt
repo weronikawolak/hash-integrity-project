@@ -1,0 +1,12 @@
+Zapisano: 01_execution_time
+Zapisano: 02_speedup_small
+Zapisano: 02_speedup_medium
+Zapisano: 02_speedup_large
+Zapisano: 02_speedup_mixed
+Zapisano: 03_efficiency
+Zapisano: 04_throughput
+Zapisano: 05_grouping
+Zapisano: 06_opencl_local_size
+Zapisano: 07_opencl_batch_size
+Zapisano: 08_verification_time
+Wszystkie wykresy zostaly zapisane.

@@ -1,0 +1,32 @@
+=== MANIFEST TEST ===
+Sun Nov 15 13:33:42 CET 2026
+
+Manifest utworzony poprawnie.
+Liczba plikow: 4
+Zapisano do: results/manifest.json
+
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "bin/random.bin",
+      "size": 102400,
+      "sha256": "60a862ddabca065c9d85611a0bd74b98d328cd4f921878bbdac8bbac43a8c728"
+    },
+    {
+      "path": "docs/test.txt",
+      "size": 10,
+      "sha256": "55f8718109829bf506b09d8af615b9f107a266e19f7a311039d1035f180b22d4"
+    },
+    {
+      "path": "empty.bin",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hello.txt",
+      "size": 12,
+      "sha256": "a948904f2f0f479b8f8197694b30184b0d2ed1c1cd2a1ec0fb85d299a192a447"
+    }
+  ]
+}

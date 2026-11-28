@@ -1,0 +1,31 @@
+Warm-up: sequential
+Warm-up: openmp_static
+Warm-up: openmp_dynamic
+Warm-up: mpi
+Warm-up: opencl
+openmp_static | run=1/5 | time=3.197348s | PASS
+opencl | run=1/5 | time=58.137029s | PASS
+mpi | run=1/5 | time=2.246635s | PASS
+openmp_dynamic | run=1/5 | time=1.030655s | PASS
+sequential | run=1/5 | time=3.384067s | PASS
+openmp_dynamic | run=2/5 | time=1.008978s | PASS
+openmp_static | run=2/5 | time=3.072677s | PASS
+opencl | run=2/5 | time=58.731639s | PASS
+sequential | run=2/5 | time=3.484470s | PASS
+mpi | run=2/5 | time=2.353663s | PASS
+sequential | run=3/5 | time=3.601490s | PASS
+opencl | run=3/5 | time=57.747655s | PASS
+openmp_static | run=3/5 | time=3.111398s | PASS
+mpi | run=3/5 | time=1.965440s | PASS
+openmp_dynamic | run=3/5 | time=1.372116s | PASS
+openmp_static | run=4/5 | time=3.153454s | PASS
+openmp_dynamic | run=4/5 | time=1.111607s | PASS
+opencl | run=4/5 | time=58.924877s | PASS
+mpi | run=4/5 | time=2.594620s | PASS
+sequential | run=4/5 | time=3.709341s | PASS
+mpi | run=5/5 | time=2.555410s | PASS
+opencl | run=5/5 | time=57.669201s | PASS
+openmp_static | run=5/5 | time=3.148210s | PASS
+sequential | run=5/5 | time=3.402340s | PASS
+openmp_dynamic | run=5/5 | time=1.051047s | PASS
+Zapisano results/verify_raw.csv

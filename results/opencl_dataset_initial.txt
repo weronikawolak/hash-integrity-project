@@ -1,0 +1,56 @@
+
+=== SMALL ===
+GPU: Intel(R) Graphics [0x3ea0]
+Pliki: 2000
+Bajty: 67476573
+Batche: 2
+Local size: 32
+Grouping: original
+Czas grupowania: 0.000000 s
+Czas pakowania: 0.170520 s
+Czas upload: 0.070571 s
+Czas kernela: 0.081513 s
+Czas download: 0.000040 s
+Czas przetwarzania: 0.354068 s
+Czas calkowity: 0.992009 s
+Manifest zapisany: results/opencl_small.json
+
+Manifest correctness: PASS
+
+=== MEDIUM ===
+GPU: Intel(R) Graphics [0x3ea0]
+Pliki: 200
+Bajty: 240805138
+Batche: 4
+Local size: 32
+Grouping: original
+Czas grupowania: 0.000000 s
+Czas pakowania: 0.419306 s
+Czas upload: 0.101099 s
+Czas kernela: 3.265618 s
+Czas download: 0.000095 s
+Czas przetwarzania: 4.192134 s
+Czas calkowity: 4.357990 s
+Manifest zapisany: results/opencl_medium.json
+
+Manifest correctness: PASS
+
+=== LARGE ===
+GPU: Intel(R) Graphics [0x3ea0]
+Pliki: 10
+Bajty: 370060181
+Batche: 8
+Local size: 32
+Grouping: original
+Czas grupowania: 0.000000 s
+Czas pakowania: 0.598693 s
+Czas upload: 0.132621 s
+Czas kernela: 102.907735 s
+Czas download: 0.000458 s
+Czas przetwarzania: 106.222169 s
+Czas calkowity: 106.299060 s
+Manifest zapisany: results/opencl_large.json
+
+Manifest correctness: PASS
+
+Zapisano results/opencl_dataset_initial.csv

@@ -1,0 +1,28 @@
+=== SMALL ===
+Files: 2000
+Bytes: 67476573
+MiB: 64.3507
+Min bytes: 1050
+Max bytes: 65526
+
+=== MEDIUM ===
+Files: 200
+Bytes: 240805138
+MiB: 229.6497
+Min bytes: 268090
+Max bytes: 2094231
+
+=== LARGE ===
+Files: 10
+Bytes: 370060181
+MiB: 352.9169
+Min bytes: 21852452
+Max bytes: 52146415
+
+=== MIXED ===
+Files: 2210
+Bytes: 678341892
+MiB: 646.9172
+Min bytes: 1050
+Max bytes: 52146415
+

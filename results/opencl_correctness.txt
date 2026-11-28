@@ -1,0 +1,1 @@
+Files results/manifest_cmake.json and results/manifest_opencl_test.json are identical

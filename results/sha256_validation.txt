@@ -1,0 +1,23 @@
+=== SHA-256 VALIDATION ===
+Sun Nov 15 13:31:39 CET 2026
+
+=== abc.txt - nasza implementacja ===
+Plik: tests/abc.txt
+Rozmiar: 3 B
+SHA-256: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+=== abc.txt - sha256sum ===
+ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad  tests/abc.txt
+
+=== empty.bin - nasza implementacja ===
+Plik: tests/empty.bin
+Rozmiar: 0 B
+SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+=== empty.bin - sha256sum ===
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  tests/empty.bin
+
+=== random10mb.bin - nasza implementacja ===
+Plik: tests/random10mb.bin
+Rozmiar: 10485760 B
+SHA-256: f60c77d18409ebb62d98b5b6963a88f02ee441eb7fd3f86a9462902c83580e1c
+=== random10mb.bin - sha256sum ===
+f60c77d18409ebb62d98b5b6963a88f02ee441eb7fd3f86a9462902c83580e1c  tests/random10mb.bin

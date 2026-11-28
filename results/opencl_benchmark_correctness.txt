@@ -1,0 +1,2 @@
+Files results/manifest_seq_benchmark.json and results/manifest_opencl_original.json are identical
+Files results/manifest_seq_benchmark.json and results/manifest_opencl_grouped.json are identical

@@ -1,0 +1,77 @@
+
+=== SMALL ===
+omp_dynamic  p=8          time=0.142493s MiB/s=451.61 PASS
+omp_static   p=8          time=0.155106s MiB/s=414.88 PASS
+omp_static   p=4          time=0.195792s MiB/s=328.67 PASS
+omp_dynamic  p=4          time=0.203786s MiB/s=315.78 PASS
+omp_dynamic  p=2          time=0.255507s MiB/s=251.85 PASS
+omp_static   p=2          time=0.256638s MiB/s=250.75 PASS
+opencl       p=0 original time=0.372199s MiB/s=172.89 PASS
+omp_dynamic  p=1          time=0.454528s MiB/s=141.58 PASS
+sequential   p=1          time=0.470230s MiB/s=136.85 PASS
+omp_static   p=1          time=0.501769s MiB/s=128.25 PASS
+mpi          p=2          time=0.849883s MiB/s=75.72 PASS
+mpi          p=4          time=0.906802s MiB/s=70.96 PASS
+mpi          p=1          time=0.981027s MiB/s=65.60 PASS
+mpi          p=8          time=1.319544s MiB/s=48.77 PASS
+
+=== MEDIUM ===
+omp_dynamic  p=8          time=0.410356s MiB/s=559.63 PASS
+omp_static   p=8          time=0.419079s MiB/s=547.99 PASS
+omp_static   p=4          time=0.479535s MiB/s=478.90 PASS
+omp_dynamic  p=4          time=0.532217s MiB/s=431.50 PASS
+omp_dynamic  p=2          time=0.759281s MiB/s=302.46 PASS
+omp_static   p=2          time=0.795393s MiB/s=288.72 PASS
+mpi          p=4          time=1.230907s MiB/s=186.57 PASS
+omp_dynamic  p=1          time=1.273393s MiB/s=180.34 PASS
+omp_static   p=1          time=1.278092s MiB/s=179.68 PASS
+sequential   p=1          time=1.320319s MiB/s=173.93 PASS
+mpi          p=2          time=1.346897s MiB/s=170.50 PASS
+mpi          p=8          time=1.588386s MiB/s=144.58 PASS
+mpi          p=1          time=1.755357s MiB/s=130.83 PASS
+opencl       p=0 original time=2.306522s MiB/s=99.57 PASS
+
+=== LARGE ===
+omp_dynamic  p=8          time=0.585457s MiB/s=602.81 PASS
+omp_dynamic  p=4          time=0.707038s MiB/s=499.15 PASS
+omp_static   p=8          time=0.710944s MiB/s=496.41 PASS
+omp_static   p=4          time=0.849390s MiB/s=415.49 PASS
+omp_dynamic  p=2          time=1.060506s MiB/s=332.78 PASS
+omp_static   p=2          time=1.110592s MiB/s=317.77 PASS
+mpi          p=4          time=1.424402s MiB/s=247.76 PASS
+mpi          p=8          time=1.484300s MiB/s=237.77 PASS
+mpi          p=2          time=1.572650s MiB/s=224.41 PASS
+omp_static   p=1          time=1.775555s MiB/s=198.76 PASS
+sequential   p=1          time=1.785730s MiB/s=197.63 PASS
+omp_dynamic  p=1          time=1.829527s MiB/s=192.90 PASS
+mpi          p=1          time=2.413316s MiB/s=146.24 PASS
+opencl       p=0 original time=55.780969s MiB/s=6.33 PASS
+
+=== MIXED ===
+omp_dynamic  p=8          time=1.142175s MiB/s=566.39 PASS
+omp_dynamic  p=4          time=1.228566s MiB/s=526.56 PASS
+mpi          p=4          time=2.043790s MiB/s=316.53 PASS
+omp_dynamic  p=2          time=2.051414s MiB/s=315.35 PASS
+mpi          p=8          time=2.150808s MiB/s=300.78 PASS
+mpi          p=2          time=2.592144s MiB/s=249.57 PASS
+omp_static   p=8          time=3.081067s MiB/s=209.97 PASS
+omp_static   p=4          time=3.204248s MiB/s=201.89 PASS
+omp_dynamic  p=1          time=3.317312s MiB/s=195.01 PASS
+omp_static   p=1          time=3.333910s MiB/s=194.04 PASS
+sequential   p=1          time=3.352546s MiB/s=192.96 PASS
+omp_static   p=2          time=3.363520s MiB/s=192.33 PASS
+mpi          p=1          time=3.948742s MiB/s=163.83 PASS
+opencl       p=0 original time=58.575271s MiB/s=11.04 PASS
+
+=== SHUFFLED ===
+opencl       p=0 grouped  time=64.587058s MiB/s=10.02 PASS
+opencl       p=0 original time=103.324524s MiB/s=6.26 PASS
+
+=== GROUPING ANALYSIS ===
+Original: 103.324524s
+Grouped: 64.587058s
+Speedup: 1.5998
+Reduction: 37.49%
+
+Validation: 290/290 PASS
+Zapisano results/final_summary.csv

@@ -1,0 +1,361 @@
+Kernel SHA256: afd97e4bb16ecc48a9edd42f4a659109085d44173a62c05a8136f7d28f581965
+
+=== SMALL ===
+Warm-up: ('sequential', 1, 0, 0, '')
+Warm-up: ('omp_static', 1, 0, 0, '')
+Warm-up: ('omp_dynamic', 1, 0, 0, '')
+Warm-up: ('mpi', 1, 0, 0, '')
+Warm-up: ('omp_static', 2, 0, 0, '')
+Warm-up: ('omp_dynamic', 2, 0, 0, '')
+Warm-up: ('mpi', 2, 0, 0, '')
+Warm-up: ('omp_static', 4, 0, 0, '')
+Warm-up: ('omp_dynamic', 4, 0, 0, '')
+Warm-up: ('mpi', 4, 0, 0, '')
+Warm-up: ('omp_static', 8, 0, 0, '')
+Warm-up: ('omp_dynamic', 8, 0, 0, '')
+Warm-up: ('mpi', 8, 0, 0, '')
+Warm-up: ('opencl', 0, 128, 32, 'original')
+small | ('omp_dynamic', 4, 0, 0, '') | run=1/5 | time=0.211945s | PASS
+small | ('mpi', 4, 0, 0, '') | run=1/5 | time=0.952940s | PASS
+small | ('omp_static', 8, 0, 0, '') | run=1/5 | time=0.245565s | PASS
+small | ('opencl', 0, 128, 32, 'original') | run=1/5 | time=0.423313s | PASS
+small | ('mpi', 2, 0, 0, '') | run=1/5 | time=0.829453s | PASS
+small | ('mpi', 8, 0, 0, '') | run=1/5 | time=1.989883s | PASS
+small | ('mpi', 1, 0, 0, '') | run=1/5 | time=1.283664s | PASS
+small | ('omp_static', 1, 0, 0, '') | run=1/5 | time=0.436253s | PASS
+small | ('omp_dynamic', 2, 0, 0, '') | run=1/5 | time=0.255507s | PASS
+small | ('omp_static', 4, 0, 0, '') | run=1/5 | time=0.183907s | PASS
+small | ('omp_dynamic', 1, 0, 0, '') | run=1/5 | time=0.454528s | PASS
+small | ('omp_dynamic', 8, 0, 0, '') | run=1/5 | time=0.123391s | PASS
+small | ('omp_static', 2, 0, 0, '') | run=1/5 | time=0.289982s | PASS
+small | ('sequential', 1, 0, 0, '') | run=1/5 | time=0.436969s | PASS
+small | ('omp_static', 2, 0, 0, '') | run=2/5 | time=0.248833s | PASS
+small | ('omp_static', 4, 0, 0, '') | run=2/5 | time=0.163860s | PASS
+small | ('omp_dynamic', 8, 0, 0, '') | run=2/5 | time=0.142493s | PASS
+small | ('omp_dynamic', 2, 0, 0, '') | run=2/5 | time=0.289129s | PASS
+small | ('omp_static', 8, 0, 0, '') | run=2/5 | time=0.155768s | PASS
+small | ('sequential', 1, 0, 0, '') | run=2/5 | time=0.550948s | PASS
+small | ('mpi', 4, 0, 0, '') | run=2/5 | time=0.906802s | PASS
+small | ('mpi', 1, 0, 0, '') | run=2/5 | time=0.964304s | PASS
+small | ('opencl', 0, 128, 32, 'original') | run=2/5 | time=0.442625s | PASS
+small | ('omp_dynamic', 1, 0, 0, '') | run=2/5 | time=0.643708s | PASS
+small | ('omp_static', 1, 0, 0, '') | run=2/5 | time=0.614961s | PASS
+small | ('mpi', 8, 0, 0, '') | run=2/5 | time=1.319544s | PASS
+small | ('omp_dynamic', 4, 0, 0, '') | run=2/5 | time=0.203786s | PASS
+small | ('mpi', 2, 0, 0, '') | run=2/5 | time=0.909410s | PASS
+small | ('omp_dynamic', 1, 0, 0, '') | run=3/5 | time=0.430045s | PASS
+small | ('mpi', 4, 0, 0, '') | run=3/5 | time=0.805039s | PASS
+small | ('omp_dynamic', 4, 0, 0, '') | run=3/5 | time=0.173601s | PASS
+small | ('omp_dynamic', 8, 0, 0, '') | run=3/5 | time=0.170482s | PASS
+small | ('mpi', 1, 0, 0, '') | run=3/5 | time=0.981027s | PASS
+small | ('mpi', 8, 0, 0, '') | run=3/5 | time=0.968275s | PASS
+small | ('sequential', 1, 0, 0, '') | run=3/5 | time=0.433600s | PASS
+small | ('omp_dynamic', 2, 0, 0, '') | run=3/5 | time=0.212938s | PASS
+small | ('omp_static', 8, 0, 0, '') | run=3/5 | time=0.155106s | PASS
+small | ('omp_static', 1, 0, 0, '') | run=3/5 | time=0.511666s | PASS
+small | ('opencl', 0, 128, 32, 'original') | run=3/5 | time=0.313305s | PASS
+small | ('omp_static', 4, 0, 0, '') | run=3/5 | time=0.214804s | PASS
+small | ('mpi', 2, 0, 0, '') | run=3/5 | time=0.849883s | PASS
+small | ('omp_static', 2, 0, 0, '') | run=3/5 | time=0.249406s | PASS
+small | ('omp_static', 4, 0, 0, '') | run=4/5 | time=0.195792s | PASS
+small | ('opencl', 0, 128, 32, 'original') | run=4/5 | time=0.312113s | PASS
+small | ('omp_dynamic', 4, 0, 0, '') | run=4/5 | time=0.200665s | PASS
+small | ('omp_dynamic', 2, 0, 0, '') | run=4/5 | time=0.305283s | PASS
+small | ('omp_dynamic', 8, 0, 0, '') | run=4/5 | time=0.191272s | PASS
+small | ('mpi', 8, 0, 0, '') | run=4/5 | time=1.544692s | PASS
+small | ('omp_static', 2, 0, 0, '') | run=4/5 | time=0.282104s | PASS
+small | ('omp_dynamic', 1, 0, 0, '') | run=4/5 | time=0.619611s | PASS
+small | ('mpi', 1, 0, 0, '') | run=4/5 | time=0.996929s | PASS
+small | ('omp_static', 8, 0, 0, '') | run=4/5 | time=0.125507s | PASS
+small | ('mpi', 4, 0, 0, '') | run=4/5 | time=0.918433s | PASS
+small | ('sequential', 1, 0, 0, '') | run=4/5 | time=0.610151s | PASS
+small | ('mpi', 2, 0, 0, '') | run=4/5 | time=0.813237s | PASS
+small | ('omp_static', 1, 0, 0, '') | run=4/5 | time=0.501769s | PASS
+small | ('omp_dynamic', 1, 0, 0, '') | run=5/5 | time=0.431897s | PASS
+small | ('omp_dynamic', 8, 0, 0, '') | run=5/5 | time=0.129597s | PASS
+small | ('mpi', 8, 0, 0, '') | run=5/5 | time=1.123537s | PASS
+small | ('sequential', 1, 0, 0, '') | run=5/5 | time=0.470230s | PASS
+small | ('omp_static', 8, 0, 0, '') | run=5/5 | time=0.136883s | PASS
+small | ('mpi', 1, 0, 0, '') | run=5/5 | time=0.905482s | PASS
+small | ('mpi', 4, 0, 0, '') | run=5/5 | time=0.826446s | PASS
+small | ('omp_static', 2, 0, 0, '') | run=5/5 | time=0.256638s | PASS
+small | ('opencl', 0, 128, 32, 'original') | run=5/5 | time=0.372199s | PASS
+small | ('omp_static', 4, 0, 0, '') | run=5/5 | time=0.255359s | PASS
+small | ('omp_dynamic', 4, 0, 0, '') | run=5/5 | time=0.204375s | PASS
+small | ('mpi', 2, 0, 0, '') | run=5/5 | time=0.963801s | PASS
+small | ('omp_static', 1, 0, 0, '') | run=5/5 | time=0.500445s | PASS
+small | ('omp_dynamic', 2, 0, 0, '') | run=5/5 | time=0.226682s | PASS
+
+=== MEDIUM ===
+Warm-up: ('sequential', 1, 0, 0, '')
+Warm-up: ('omp_static', 1, 0, 0, '')
+Warm-up: ('omp_dynamic', 1, 0, 0, '')
+Warm-up: ('mpi', 1, 0, 0, '')
+Warm-up: ('omp_static', 2, 0, 0, '')
+Warm-up: ('omp_dynamic', 2, 0, 0, '')
+Warm-up: ('mpi', 2, 0, 0, '')
+Warm-up: ('omp_static', 4, 0, 0, '')
+Warm-up: ('omp_dynamic', 4, 0, 0, '')
+Warm-up: ('mpi', 4, 0, 0, '')
+Warm-up: ('omp_static', 8, 0, 0, '')
+Warm-up: ('omp_dynamic', 8, 0, 0, '')
+Warm-up: ('mpi', 8, 0, 0, '')
+Warm-up: ('opencl', 0, 128, 32, 'original')
+medium | ('omp_dynamic', 4, 0, 0, '') | run=1/5 | time=0.618752s | PASS
+medium | ('mpi', 4, 0, 0, '') | run=1/5 | time=1.441298s | PASS
+medium | ('omp_static', 8, 0, 0, '') | run=1/5 | time=0.552790s | PASS
+medium | ('opencl', 0, 128, 32, 'original') | run=1/5 | time=2.989195s | PASS
+medium | ('mpi', 2, 0, 0, '') | run=1/5 | time=1.998020s | PASS
+medium | ('mpi', 8, 0, 0, '') | run=1/5 | time=1.712659s | PASS
+medium | ('mpi', 1, 0, 0, '') | run=1/5 | time=2.096415s | PASS
+medium | ('omp_static', 1, 0, 0, '') | run=1/5 | time=1.442798s | PASS
+medium | ('omp_dynamic', 2, 0, 0, '') | run=1/5 | time=0.792203s | PASS
+medium | ('omp_static', 4, 0, 0, '') | run=1/5 | time=0.528392s | PASS
+medium | ('omp_dynamic', 1, 0, 0, '') | run=1/5 | time=1.273393s | PASS
+medium | ('omp_dynamic', 8, 0, 0, '') | run=1/5 | time=0.391781s | PASS
+medium | ('omp_static', 2, 0, 0, '') | run=1/5 | time=0.795667s | PASS
+medium | ('sequential', 1, 0, 0, '') | run=1/5 | time=1.227759s | PASS
+medium | ('omp_static', 2, 0, 0, '') | run=2/5 | time=0.787984s | PASS
+medium | ('omp_static', 4, 0, 0, '') | run=2/5 | time=0.466231s | PASS
+medium | ('omp_dynamic', 8, 0, 0, '') | run=2/5 | time=0.452517s | PASS
+medium | ('omp_dynamic', 2, 0, 0, '') | run=2/5 | time=0.759281s | PASS
+medium | ('omp_static', 8, 0, 0, '') | run=2/5 | time=0.423067s | PASS
+medium | ('sequential', 1, 0, 0, '') | run=2/5 | time=1.333419s | PASS
+medium | ('mpi', 4, 0, 0, '') | run=2/5 | time=1.174516s | PASS
+medium | ('mpi', 1, 0, 0, '') | run=2/5 | time=1.755357s | PASS
+medium | ('opencl', 0, 128, 32, 'original') | run=2/5 | time=2.635259s | PASS
+medium | ('omp_dynamic', 1, 0, 0, '') | run=2/5 | time=1.253576s | PASS
+medium | ('omp_static', 1, 0, 0, '') | run=2/5 | time=1.340659s | PASS
+medium | ('mpi', 8, 0, 0, '') | run=2/5 | time=1.292712s | PASS
+medium | ('omp_dynamic', 4, 0, 0, '') | run=2/5 | time=0.580375s | PASS
+medium | ('mpi', 2, 0, 0, '') | run=2/5 | time=1.475467s | PASS
+medium | ('omp_dynamic', 1, 0, 0, '') | run=3/5 | time=1.426160s | PASS
+medium | ('mpi', 4, 0, 0, '') | run=3/5 | time=1.177365s | PASS
+medium | ('omp_dynamic', 4, 0, 0, '') | run=3/5 | time=0.500805s | PASS
+medium | ('omp_dynamic', 8, 0, 0, '') | run=3/5 | time=0.446821s | PASS
+medium | ('mpi', 1, 0, 0, '') | run=3/5 | time=1.824358s | PASS
+medium | ('mpi', 8, 0, 0, '') | run=3/5 | time=1.886662s | PASS
+medium | ('sequential', 1, 0, 0, '') | run=3/5 | time=1.485731s | PASS
+medium | ('omp_dynamic', 2, 0, 0, '') | run=3/5 | time=0.719063s | PASS
+medium | ('omp_static', 8, 0, 0, '') | run=3/5 | time=0.419079s | PASS
+medium | ('omp_static', 1, 0, 0, '') | run=3/5 | time=1.278092s | PASS
+medium | ('opencl', 0, 128, 32, 'original') | run=3/5 | time=2.306522s | PASS
+medium | ('omp_static', 4, 0, 0, '') | run=3/5 | time=0.452627s | PASS
+medium | ('mpi', 2, 0, 0, '') | run=3/5 | time=1.238123s | PASS
+medium | ('omp_static', 2, 0, 0, '') | run=3/5 | time=0.713791s | PASS
+medium | ('omp_static', 4, 0, 0, '') | run=4/5 | time=0.617419s | PASS
+medium | ('opencl', 0, 128, 32, 'original') | run=4/5 | time=2.285297s | PASS
+medium | ('omp_dynamic', 4, 0, 0, '') | run=4/5 | time=0.455782s | PASS
+medium | ('omp_dynamic', 2, 0, 0, '') | run=4/5 | time=0.785505s | PASS
+medium | ('omp_dynamic', 8, 0, 0, '') | run=4/5 | time=0.410356s | PASS
+medium | ('mpi', 8, 0, 0, '') | run=4/5 | time=1.588386s | PASS
+medium | ('omp_static', 2, 0, 0, '') | run=4/5 | time=1.055075s | PASS
+medium | ('omp_dynamic', 1, 0, 0, '') | run=4/5 | time=1.440774s | PASS
+medium | ('mpi', 1, 0, 0, '') | run=4/5 | time=1.696514s | PASS
+medium | ('omp_static', 8, 0, 0, '') | run=4/5 | time=0.383998s | PASS
+medium | ('mpi', 4, 0, 0, '') | run=4/5 | time=1.284281s | PASS
+medium | ('sequential', 1, 0, 0, '') | run=4/5 | time=1.229511s | PASS
+medium | ('mpi', 2, 0, 0, '') | run=4/5 | time=1.346897s | PASS
+medium | ('omp_static', 1, 0, 0, '') | run=4/5 | time=1.229594s | PASS
+medium | ('omp_dynamic', 1, 0, 0, '') | run=5/5 | time=1.188806s | PASS
+medium | ('omp_dynamic', 8, 0, 0, '') | run=5/5 | time=0.360411s | PASS
+medium | ('mpi', 8, 0, 0, '') | run=5/5 | time=1.434088s | PASS
+medium | ('sequential', 1, 0, 0, '') | run=5/5 | time=1.320319s | PASS
+medium | ('omp_static', 8, 0, 0, '') | run=5/5 | time=0.390116s | PASS
+medium | ('mpi', 1, 0, 0, '') | run=5/5 | time=1.749130s | PASS
+medium | ('mpi', 4, 0, 0, '') | run=5/5 | time=1.230907s | PASS
+medium | ('omp_static', 2, 0, 0, '') | run=5/5 | time=0.795393s | PASS
+medium | ('opencl', 0, 128, 32, 'original') | run=5/5 | time=2.257517s | PASS
+medium | ('omp_static', 4, 0, 0, '') | run=5/5 | time=0.479535s | PASS
+medium | ('omp_dynamic', 4, 0, 0, '') | run=5/5 | time=0.532217s | PASS
+medium | ('mpi', 2, 0, 0, '') | run=5/5 | time=1.316899s | PASS
+medium | ('omp_static', 1, 0, 0, '') | run=5/5 | time=1.227137s | PASS
+medium | ('omp_dynamic', 2, 0, 0, '') | run=5/5 | time=0.716992s | PASS
+
+=== LARGE ===
+Warm-up: ('sequential', 1, 0, 0, '')
+Warm-up: ('omp_static', 1, 0, 0, '')
+Warm-up: ('omp_dynamic', 1, 0, 0, '')
+Warm-up: ('mpi', 1, 0, 0, '')
+Warm-up: ('omp_static', 2, 0, 0, '')
+Warm-up: ('omp_dynamic', 2, 0, 0, '')
+Warm-up: ('mpi', 2, 0, 0, '')
+Warm-up: ('omp_static', 4, 0, 0, '')
+Warm-up: ('omp_dynamic', 4, 0, 0, '')
+Warm-up: ('mpi', 4, 0, 0, '')
+Warm-up: ('omp_static', 8, 0, 0, '')
+Warm-up: ('omp_dynamic', 8, 0, 0, '')
+Warm-up: ('mpi', 8, 0, 0, '')
+Warm-up: ('opencl', 0, 128, 32, 'original')
+large | ('omp_dynamic', 4, 0, 0, '') | run=1/5 | time=0.731539s | PASS
+large | ('mpi', 4, 0, 0, '') | run=1/5 | time=1.277399s | PASS
+large | ('omp_static', 8, 0, 0, '') | run=1/5 | time=0.710944s | PASS
+large | ('opencl', 0, 128, 32, 'original') | run=1/5 | time=55.780969s | PASS
+large | ('mpi', 2, 0, 0, '') | run=1/5 | time=1.632148s | PASS
+large | ('mpi', 8, 0, 0, '') | run=1/5 | time=1.470984s | PASS
+large | ('mpi', 1, 0, 0, '') | run=1/5 | time=2.432199s | PASS
+large | ('omp_static', 1, 0, 0, '') | run=1/5 | time=1.809531s | PASS
+large | ('omp_dynamic', 2, 0, 0, '') | run=1/5 | time=1.113939s | PASS
+large | ('omp_static', 4, 0, 0, '') | run=1/5 | time=0.885116s | PASS
+large | ('omp_dynamic', 1, 0, 0, '') | run=1/5 | time=1.768481s | PASS
+large | ('omp_dynamic', 8, 0, 0, '') | run=1/5 | time=0.545386s | PASS
+large | ('omp_static', 2, 0, 0, '') | run=1/5 | time=1.067058s | PASS
+large | ('sequential', 1, 0, 0, '') | run=1/5 | time=1.775513s | PASS
+large | ('omp_static', 2, 0, 0, '') | run=2/5 | time=1.072887s | PASS
+large | ('omp_static', 4, 0, 0, '') | run=2/5 | time=0.835092s | PASS
+large | ('omp_dynamic', 8, 0, 0, '') | run=2/5 | time=0.565597s | PASS
+large | ('omp_dynamic', 2, 0, 0, '') | run=2/5 | time=1.027042s | PASS
+large | ('omp_static', 8, 0, 0, '') | run=2/5 | time=0.691343s | PASS
+large | ('sequential', 1, 0, 0, '') | run=2/5 | time=1.773483s | PASS
+large | ('mpi', 4, 0, 0, '') | run=2/5 | time=1.424402s | PASS
+large | ('mpi', 1, 0, 0, '') | run=2/5 | time=2.413316s | PASS
+large | ('opencl', 0, 128, 32, 'original') | run=2/5 | time=55.280880s | PASS
+large | ('omp_dynamic', 1, 0, 0, '') | run=2/5 | time=1.855756s | PASS
+large | ('omp_static', 1, 0, 0, '') | run=2/5 | time=1.773710s | PASS
+large | ('mpi', 8, 0, 0, '') | run=2/5 | time=1.484300s | PASS
+large | ('omp_dynamic', 4, 0, 0, '') | run=2/5 | time=0.694953s | PASS
+large | ('mpi', 2, 0, 0, '') | run=2/5 | time=1.509241s | PASS
+large | ('omp_dynamic', 1, 0, 0, '') | run=3/5 | time=1.769944s | PASS
+large | ('mpi', 4, 0, 0, '') | run=3/5 | time=1.216013s | PASS
+large | ('omp_dynamic', 4, 0, 0, '') | run=3/5 | time=0.791343s | PASS
+large | ('omp_dynamic', 8, 0, 0, '') | run=3/5 | time=0.594998s | PASS
+large | ('mpi', 1, 0, 0, '') | run=3/5 | time=2.403798s | PASS
+large | ('mpi', 8, 0, 0, '') | run=3/5 | time=1.462766s | PASS
+large | ('sequential', 1, 0, 0, '') | run=3/5 | time=1.884175s | PASS
+large | ('omp_dynamic', 2, 0, 0, '') | run=3/5 | time=1.053815s | PASS
+large | ('omp_static', 8, 0, 0, '') | run=3/5 | time=0.727885s | PASS
+large | ('omp_static', 1, 0, 0, '') | run=3/5 | time=1.775555s | PASS
+large | ('opencl', 0, 128, 32, 'original') | run=3/5 | time=57.203923s | PASS
+large | ('omp_static', 4, 0, 0, '') | run=3/5 | time=0.858623s | PASS
+large | ('mpi', 2, 0, 0, '') | run=3/5 | time=1.572650s | PASS
+large | ('omp_static', 2, 0, 0, '') | run=3/5 | time=1.139032s | PASS
+large | ('omp_static', 4, 0, 0, '') | run=4/5 | time=0.849390s | PASS
+large | ('opencl', 0, 128, 32, 'original') | run=4/5 | time=56.639090s | PASS
+large | ('omp_dynamic', 4, 0, 0, '') | run=4/5 | time=0.672456s | PASS
+large | ('omp_dynamic', 2, 0, 0, '') | run=4/5 | time=1.062773s | PASS
+large | ('omp_dynamic', 8, 0, 0, '') | run=4/5 | time=0.585457s | PASS
+large | ('mpi', 8, 0, 0, '') | run=4/5 | time=1.989923s | PASS
+large | ('omp_static', 2, 0, 0, '') | run=4/5 | time=1.110592s | PASS
+large | ('omp_dynamic', 1, 0, 0, '') | run=4/5 | time=1.829527s | PASS
+large | ('mpi', 1, 0, 0, '') | run=4/5 | time=2.332726s | PASS
+large | ('omp_static', 8, 0, 0, '') | run=4/5 | time=0.699204s | PASS
+large | ('mpi', 4, 0, 0, '') | run=4/5 | time=1.462834s | PASS
+large | ('sequential', 1, 0, 0, '') | run=4/5 | time=1.785730s | PASS
+large | ('mpi', 2, 0, 0, '') | run=4/5 | time=1.560673s | PASS
+large | ('omp_static', 1, 0, 0, '') | run=4/5 | time=2.026782s | PASS
+large | ('omp_dynamic', 1, 0, 0, '') | run=5/5 | time=2.056805s | PASS
+large | ('omp_dynamic', 8, 0, 0, '') | run=5/5 | time=0.666480s | PASS
+large | ('mpi', 8, 0, 0, '') | run=5/5 | time=1.707781s | PASS
+large | ('sequential', 1, 0, 0, '') | run=5/5 | time=2.134106s | PASS
+large | ('omp_static', 8, 0, 0, '') | run=5/5 | time=0.830927s | PASS
+large | ('mpi', 1, 0, 0, '') | run=5/5 | time=2.454631s | PASS
+large | ('mpi', 4, 0, 0, '') | run=5/5 | time=1.574827s | PASS
+large | ('omp_static', 2, 0, 0, '') | run=5/5 | time=1.318162s | PASS
+large | ('opencl', 0, 128, 32, 'original') | run=5/5 | time=55.155218s | PASS
+large | ('omp_static', 4, 0, 0, '') | run=5/5 | time=0.830787s | PASS
+large | ('omp_dynamic', 4, 0, 0, '') | run=5/5 | time=0.707038s | PASS
+large | ('mpi', 2, 0, 0, '') | run=5/5 | time=1.718707s | PASS
+large | ('omp_static', 1, 0, 0, '') | run=5/5 | time=1.770060s | PASS
+large | ('omp_dynamic', 2, 0, 0, '') | run=5/5 | time=1.060506s | PASS
+
+=== MIXED ===
+Warm-up: ('sequential', 1, 0, 0, '')
+Warm-up: ('omp_static', 1, 0, 0, '')
+Warm-up: ('omp_dynamic', 1, 0, 0, '')
+Warm-up: ('mpi', 1, 0, 0, '')
+Warm-up: ('omp_static', 2, 0, 0, '')
+Warm-up: ('omp_dynamic', 2, 0, 0, '')
+Warm-up: ('mpi', 2, 0, 0, '')
+Warm-up: ('omp_static', 4, 0, 0, '')
+Warm-up: ('omp_dynamic', 4, 0, 0, '')
+Warm-up: ('mpi', 4, 0, 0, '')
+Warm-up: ('omp_static', 8, 0, 0, '')
+Warm-up: ('omp_dynamic', 8, 0, 0, '')
+Warm-up: ('mpi', 8, 0, 0, '')
+Warm-up: ('opencl', 0, 128, 32, 'original')
+mixed | ('omp_dynamic', 4, 0, 0, '') | run=1/5 | time=1.113370s | PASS
+mixed | ('mpi', 4, 0, 0, '') | run=1/5 | time=2.032711s | PASS
+mixed | ('omp_static', 8, 0, 0, '') | run=1/5 | time=3.062509s | PASS
+mixed | ('opencl', 0, 128, 32, 'original') | run=1/5 | time=58.575271s | PASS
+mixed | ('mpi', 2, 0, 0, '') | run=1/5 | time=2.509000s | PASS
+mixed | ('mpi', 8, 0, 0, '') | run=1/5 | time=2.093626s | PASS
+mixed | ('mpi', 1, 0, 0, '') | run=1/5 | time=3.878756s | PASS
+mixed | ('omp_static', 1, 0, 0, '') | run=1/5 | time=3.333910s | PASS
+mixed | ('omp_dynamic', 2, 0, 0, '') | run=1/5 | time=1.747034s | PASS
+mixed | ('omp_static', 4, 0, 0, '') | run=1/5 | time=2.996245s | PASS
+mixed | ('omp_dynamic', 1, 0, 0, '') | run=1/5 | time=3.265837s | PASS
+mixed | ('omp_dynamic', 8, 0, 0, '') | run=1/5 | time=0.944781s | PASS
+mixed | ('omp_static', 2, 0, 0, '') | run=1/5 | time=3.060382s | PASS
+mixed | ('sequential', 1, 0, 0, '') | run=1/5 | time=3.282554s | PASS
+mixed | ('omp_static', 2, 0, 0, '') | run=2/5 | time=3.363520s | PASS
+mixed | ('omp_static', 4, 0, 0, '') | run=2/5 | time=3.795723s | PASS
+mixed | ('omp_dynamic', 8, 0, 0, '') | run=2/5 | time=1.229491s | PASS
+mixed | ('omp_dynamic', 2, 0, 0, '') | run=2/5 | time=2.241174s | PASS
+mixed | ('omp_static', 8, 0, 0, '') | run=2/5 | time=3.071103s | PASS
+mixed | ('sequential', 1, 0, 0, '') | run=2/5 | time=3.307754s | PASS
+mixed | ('mpi', 4, 0, 0, '') | run=2/5 | time=2.364529s | PASS
+mixed | ('mpi', 1, 0, 0, '') | run=2/5 | time=3.905194s | PASS
+mixed | ('opencl', 0, 128, 32, 'original') | run=2/5 | time=59.327700s | PASS
+mixed | ('omp_dynamic', 1, 0, 0, '') | run=2/5 | time=3.475474s | PASS
+mixed | ('omp_static', 1, 0, 0, '') | run=2/5 | time=3.304647s | PASS
+mixed | ('mpi', 8, 0, 0, '') | run=2/5 | time=2.150808s | PASS
+mixed | ('omp_dynamic', 4, 0, 0, '') | run=2/5 | time=1.281812s | PASS
+mixed | ('mpi', 2, 0, 0, '') | run=2/5 | time=2.592144s | PASS
+mixed | ('omp_dynamic', 1, 0, 0, '') | run=3/5 | time=3.317312s | PASS
+mixed | ('mpi', 4, 0, 0, '') | run=3/5 | time=1.962483s | PASS
+mixed | ('omp_dynamic', 4, 0, 0, '') | run=3/5 | time=1.568981s | PASS
+mixed | ('omp_dynamic', 8, 0, 0, '') | run=3/5 | time=1.260680s | PASS
+mixed | ('mpi', 1, 0, 0, '') | run=3/5 | time=4.057857s | PASS
+mixed | ('mpi', 8, 0, 0, '') | run=3/5 | time=2.498418s | PASS
+mixed | ('sequential', 1, 0, 0, '') | run=3/5 | time=3.456050s | PASS
+mixed | ('omp_dynamic', 2, 0, 0, '') | run=3/5 | time=2.051414s | PASS
+mixed | ('omp_static', 8, 0, 0, '') | run=3/5 | time=3.111141s | PASS
+mixed | ('omp_static', 1, 0, 0, '') | run=3/5 | time=3.329257s | PASS
+mixed | ('opencl', 0, 128, 32, 'original') | run=3/5 | time=59.389751s | PASS
+mixed | ('omp_static', 4, 0, 0, '') | run=3/5 | time=3.231396s | PASS
+mixed | ('mpi', 2, 0, 0, '') | run=3/5 | time=2.670404s | PASS
+mixed | ('omp_static', 2, 0, 0, '') | run=3/5 | time=3.399108s | PASS
+mixed | ('omp_static', 4, 0, 0, '') | run=4/5 | time=3.145678s | PASS
+mixed | ('opencl', 0, 128, 32, 'original') | run=4/5 | time=58.397933s | PASS
+mixed | ('omp_dynamic', 4, 0, 0, '') | run=4/5 | time=1.163015s | PASS
+mixed | ('omp_dynamic', 2, 0, 0, '') | run=4/5 | time=1.780413s | PASS
+mixed | ('omp_dynamic', 8, 0, 0, '') | run=4/5 | time=1.000927s | PASS
+mixed | ('mpi', 8, 0, 0, '') | run=4/5 | time=2.039376s | PASS
+mixed | ('omp_static', 2, 0, 0, '') | run=4/5 | time=3.232754s | PASS
+mixed | ('omp_dynamic', 1, 0, 0, '') | run=4/5 | time=3.364555s | PASS
+mixed | ('mpi', 1, 0, 0, '') | run=4/5 | time=3.948742s | PASS
+mixed | ('omp_static', 8, 0, 0, '') | run=4/5 | time=3.090986s | PASS
+mixed | ('mpi', 4, 0, 0, '') | run=4/5 | time=2.043790s | PASS
+mixed | ('sequential', 1, 0, 0, '') | run=4/5 | time=3.352546s | PASS
+mixed | ('mpi', 2, 0, 0, '') | run=4/5 | time=2.607435s | PASS
+mixed | ('omp_static', 1, 0, 0, '') | run=4/5 | time=3.508112s | PASS
+mixed | ('omp_dynamic', 1, 0, 0, '') | run=5/5 | time=3.279002s | PASS
+mixed | ('omp_dynamic', 8, 0, 0, '') | run=5/5 | time=1.142175s | PASS
+mixed | ('mpi', 8, 0, 0, '') | run=5/5 | time=2.486707s | PASS
+mixed | ('sequential', 1, 0, 0, '') | run=5/5 | time=3.503287s | PASS
+mixed | ('omp_static', 8, 0, 0, '') | run=5/5 | time=3.081067s | PASS
+mixed | ('mpi', 1, 0, 0, '') | run=5/5 | time=4.007241s | PASS
+mixed | ('mpi', 4, 0, 0, '') | run=5/5 | time=2.768774s | PASS
+mixed | ('omp_static', 2, 0, 0, '') | run=5/5 | time=3.401498s | PASS
+mixed | ('opencl', 0, 128, 32, 'original') | run=5/5 | time=58.065977s | PASS
+mixed | ('omp_static', 4, 0, 0, '') | run=5/5 | time=3.204248s | PASS
+mixed | ('omp_dynamic', 4, 0, 0, '') | run=5/5 | time=1.228566s | PASS
+mixed | ('mpi', 2, 0, 0, '') | run=5/5 | time=2.567981s | PASS
+mixed | ('omp_static', 1, 0, 0, '') | run=5/5 | time=3.511759s | PASS
+mixed | ('omp_dynamic', 2, 0, 0, '') | run=5/5 | time=2.118171s | PASS
+
+=== SHUFFLED ===
+Warm-up: ('opencl', 0, 128, 32, 'original')
+Warm-up: ('opencl', 0, 128, 32, 'grouped')
+shuffled | ('opencl', 0, 128, 32, 'grouped') | run=1/5 | time=64.587058s | PASS
+shuffled | ('opencl', 0, 128, 32, 'original') | run=1/5 | time=104.025538s | PASS
+shuffled | ('opencl', 0, 128, 32, 'original') | run=2/5 | time=104.605911s | PASS
+shuffled | ('opencl', 0, 128, 32, 'grouped') | run=2/5 | time=67.156221s | PASS
+shuffled | ('opencl', 0, 128, 32, 'original') | run=3/5 | time=103.324524s | PASS
+shuffled | ('opencl', 0, 128, 32, 'grouped') | run=3/5 | time=67.432094s | PASS
+shuffled | ('opencl', 0, 128, 32, 'grouped') | run=4/5 | time=56.838900s | PASS
+shuffled | ('opencl', 0, 128, 32, 'original') | run=4/5 | time=88.874261s | PASS
+shuffled | ('opencl', 0, 128, 32, 'original') | run=5/5 | time=88.740391s | PASS
+shuffled | ('opencl', 0, 128, 32, 'grouped') | run=5/5 | time=56.049320s | PASS
+
+Zapisano: results/final_raw.csv

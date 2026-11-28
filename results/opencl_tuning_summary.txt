@@ -1,0 +1,12 @@
+Batch=128 MiB Local= 32 original total=0.252647s kernel=0.047900s MiB/s=254.71
+Batch= 64 MiB Local= 16 original total=0.292017s kernel=0.076190s MiB/s=220.37
+Batch= 64 MiB Local= 64 original total=0.295904s kernel=0.073090s MiB/s=217.47
+Batch= 64 MiB Local=128 original total=0.297773s kernel=0.073114s MiB/s=216.11
+Batch= 64 MiB Local= 32 grouped  total=0.304321s kernel=0.061227s MiB/s=211.46
+Batch= 64 MiB Local= 32 original total=0.311997s kernel=0.072656s MiB/s=206.25
+Batch= 32 MiB Local= 32 original total=0.312803s kernel=0.089701s MiB/s=205.72
+Batch= 16 MiB Local= 32 original total=0.351121s kernel=0.136086s MiB/s=183.27
+Batch= 64 MiB Local=  8 original total=0.358010s kernel=0.078620s MiB/s=179.75
+
+Najlepsza konfiguracja dla SMALL:
+{'batch_mib': 128, 'local_size': 32, 'grouping': 'original', 'median_total_seconds': 0.252647, 'min_total_seconds': 0.248375, 'max_total_seconds': 0.271206, 'median_kernel_seconds': 0.0479, 'median_grouping_seconds': 0.0, 'median_packing_seconds': 0.076721, 'files_per_second': 7916.183449635261, 'mib_per_second': 254.7058727363136}

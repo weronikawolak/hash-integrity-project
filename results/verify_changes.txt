@@ -1,0 +1,11 @@
+[OK]       bin/random.bin
+[MISSING]  docs/test.txt
+[OK]       empty.bin
+[MODIFIED] hello.txt
+[NEW]      new_file.txt
+
+=== PODSUMOWANIE ===
+OK:        2
+Modified:  1
+Missing:   1
+New:       1

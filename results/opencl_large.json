@@ -1,0 +1,55 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "large_00000.bin",
+      "sha256": "f3ab60f1aafe04420b476f28f4773f741b0dd93d19da9e9b8ef4da4c594bcdc3",
+      "size": 39652606
+    },
+    {
+      "path": "large_00001.bin",
+      "sha256": "448852e965a4db88260c88a38ad03635f4ec902e0ca6da4adface0a10a8e6fb6",
+      "size": 21852452
+    },
+    {
+      "path": "large_00002.bin",
+      "sha256": "c3219edca1ffa29581b95cd986bbac284ee2c019b8baf220ea31d4a8227f08f1",
+      "size": 41405998
+    },
+    {
+      "path": "large_00003.bin",
+      "sha256": "971ee2c225b71f7e78d4a1551106bf8662a616654082d1ca660233df12584b4b",
+      "size": 52146415
+    },
+    {
+      "path": "large_00004.bin",
+      "sha256": "5d4d50fd39cd55b502757cd6e13945c034a103e98c1a65f0b6521c4ce135894d",
+      "size": 43044673
+    },
+    {
+      "path": "large_00005.bin",
+      "sha256": "eb8659a7c7bac628288b7d6c3c89060ed99bb741a61b1cc08eddf59769c06bb1",
+      "size": 48803605
+    },
+    {
+      "path": "large_00006.bin",
+      "sha256": "7e336b72c94d85131c5081b1cff3eb2e457c4be8abfdbedefc6aa740b7b3f81f",
+      "size": 44240551
+    },
+    {
+      "path": "large_00007.bin",
+      "sha256": "ef3bf9011198b09595ec127acc69a143f2cd5e7e4783a49d49115eb763aa54aa",
+      "size": 29945576
+    },
+    {
+      "path": "large_00008.bin",
+      "sha256": "332f58408a3bcc4a473e16bf42b56fdbda2c438ed9368819a35ff09607e39ee5",
+      "size": 21943027
+    },
+    {
+      "path": "large_00009.bin",
+      "sha256": "74633ad4b98bf64e7e02ed4bb2dba9088600177e48641d6e4a8adf48b77db82f",
+      "size": 27025278
+    }
+  ]
+}

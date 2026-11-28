@@ -1,0 +1,65 @@
+
+Batch=64 MiB local=8 grouping=original - warm-up
+Run=1/5 kernel=0.082733s total=0.384560s PASS
+Run=2/5 kernel=0.078620s total=0.403264s PASS
+Run=3/5 kernel=0.083297s total=0.337234s PASS
+Run=4/5 kernel=0.078370s total=0.315530s PASS
+Run=5/5 kernel=0.075722s total=0.358010s PASS
+
+Batch=64 MiB local=16 grouping=original - warm-up
+Run=1/5 kernel=0.078181s total=0.304425s PASS
+Run=2/5 kernel=0.072577s total=0.286333s PASS
+Run=3/5 kernel=0.076190s total=0.305003s PASS
+Run=4/5 kernel=0.072455s total=0.292017s PASS
+Run=5/5 kernel=0.076227s total=0.287050s PASS
+
+Batch=64 MiB local=32 grouping=original - warm-up
+Run=1/5 kernel=0.072415s total=0.291874s PASS
+Run=2/5 kernel=0.072569s total=0.285563s PASS
+Run=3/5 kernel=0.073161s total=0.340106s PASS
+Run=4/5 kernel=0.072656s total=0.320552s PASS
+Run=5/5 kernel=0.074589s total=0.311997s PASS
+
+Batch=64 MiB local=64 grouping=original - warm-up
+Run=1/5 kernel=0.072996s total=0.319687s PASS
+Run=2/5 kernel=0.073090s total=0.326689s PASS
+Run=3/5 kernel=0.078526s total=0.295904s PASS
+Run=4/5 kernel=0.073491s total=0.294476s PASS
+Run=5/5 kernel=0.072036s total=0.275712s PASS
+
+Batch=64 MiB local=128 grouping=original - warm-up
+Run=1/5 kernel=0.073200s total=0.297773s PASS
+Run=2/5 kernel=0.071739s total=0.296640s PASS
+Run=3/5 kernel=0.072288s total=0.284988s PASS
+Run=4/5 kernel=0.073741s total=0.305707s PASS
+Run=5/5 kernel=0.073114s total=0.353401s PASS
+
+Batch=16 MiB local=32 grouping=original - warm-up
+Run=1/5 kernel=0.136663s total=0.339085s PASS
+Run=2/5 kernel=0.141097s total=0.376924s PASS
+Run=3/5 kernel=0.135561s total=0.375569s PASS
+Run=4/5 kernel=0.136086s total=0.351121s PASS
+Run=5/5 kernel=0.135822s total=0.344908s PASS
+
+Batch=32 MiB local=32 grouping=original - warm-up
+Run=1/5 kernel=0.091134s total=0.324794s PASS
+Run=2/5 kernel=0.089422s total=0.301026s PASS
+Run=3/5 kernel=0.090236s total=0.304129s PASS
+Run=4/5 kernel=0.089701s total=0.312803s PASS
+Run=5/5 kernel=0.089417s total=0.312836s PASS
+
+Batch=128 MiB local=32 grouping=original - warm-up
+Run=1/5 kernel=0.047439s total=0.252647s PASS
+Run=2/5 kernel=0.047900s total=0.264660s PASS
+Run=3/5 kernel=0.048174s total=0.271206s PASS
+Run=4/5 kernel=0.046781s total=0.248375s PASS
+Run=5/5 kernel=0.049903s total=0.250487s PASS
+
+Batch=64 MiB local=32 grouping=grouped - warm-up
+Run=1/5 kernel=0.062861s total=0.258170s PASS
+Run=2/5 kernel=0.060003s total=0.274890s PASS
+Run=3/5 kernel=0.062095s total=0.304321s PASS
+Run=4/5 kernel=0.061227s total=0.318343s PASS
+Run=5/5 kernel=0.061012s total=0.319238s PASS
+
+Zapisano: results/opencl_tuning_raw.csv

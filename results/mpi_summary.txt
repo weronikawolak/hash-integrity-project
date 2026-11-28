@@ -1,0 +1,5 @@
+P=1 time=3.7108s S=1.000 E=1.000 files/s=595.6 MiB/s=174.3
+P=2 time=2.3844s S=1.556 E=0.778 files/s=926.9 MiB/s=271.3
+P=4 time=1.8957s S=1.957 E=0.489 files/s=1165.8 MiB/s=341.2
+P=8 time=1.7524s S=2.118 E=0.265 files/s=1261.1 MiB/s=369.2
+Zapisano: results/mpi_summary.csv

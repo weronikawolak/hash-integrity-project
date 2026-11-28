@@ -1,0 +1,157 @@
+=== SOURCE CODE ===
+src/common/file_utils.cpp
+src/common/file_utils.hpp
+src/common/manifest.cpp
+src/common/manifest.hpp
+src/common/sha256.cpp
+src/common/sha256.hpp
+src/mpi/main.cpp
+src/opencl/device_test.cpp
+src/opencl/main.cpp
+src/opencl/sha256.cl
+src/opencl/sha256_baseline.cl
+src/opencl/sha256_optimized.cl
+src/opencl/sha256_test.cpp
+src/openmp/main.cpp
+src/sequential/main.cpp
+=== SCRIPTS ===
+scripts/analyze_final.py
+scripts/analyze_mpi.py
+scripts/analyze_opencl_tuning.py
+scripts/analyze_openmp.py
+scripts/analyze_verify.py
+scripts/benchmark_final.py
+scripts/benchmark_mpi.py
+scripts/benchmark_openmp.py
+scripts/benchmark_verify.py
+scripts/generate_dataset.py
+scripts/generate_shuffled.py
+scripts/opencl_dataset_test.py
+scripts/opencl_tuning.py
+scripts/plot_results.py
+scripts/test_final.py
+scripts/verify_parallel.py
+=== RESULTS ===
+results/benchmark_dynamic_1.json
+results/benchmark_dynamic_2.json
+results/benchmark_dynamic_4.json
+results/benchmark_dynamic_8.json
+results/benchmark_static_1.json
+results/benchmark_static_2.json
+results/benchmark_static_4.json
+results/benchmark_static_8.json
+results/datasets_info.txt
+results/environment.txt
+results/final_benchmark_log.txt
+results/final_raw.csv
+results/final_summary.csv
+results/final_summary.txt
+results/final_temp_manifest.json
+results/final_validation.txt
+results/gpu_environment.txt
+results/manifest.json
+results/manifest_cmake.json
+results/manifest_mpi_1.json
+results/manifest_mpi_2.json
+results/manifest_mpi_4.json
+results/manifest_mpi_benchmark.json
+results/manifest_omp_dynamic.json
+results/manifest_omp_dynamic_1.json
+results/manifest_omp_dynamic_2.json
+results/manifest_omp_dynamic_4.json
+results/manifest_omp_dynamic_8.json
+results/manifest_omp_static.json
+results/manifest_omp_static_1.json
+results/manifest_omp_static_2.json
+results/manifest_omp_static_4.json
+results/manifest_omp_static_8.json
+results/manifest_opencl_grouped.json
+results/manifest_opencl_optimized.json
+results/manifest_opencl_original.json
+results/manifest_opencl_test.json
+results/manifest_seq_benchmark.json
+results/manifest_test.txt
+results/mpi_benchmark_log.txt
+results/mpi_benchmark_partial.txt
+results/mpi_correctness.txt
+results/mpi_initial_benchmark.txt
+results/mpi_raw.csv
+results/mpi_raw_partial.csv
+results/mpi_summary.csv
+results/mpi_summary.txt
+results/opencl_benchmark_correctness.txt
+results/opencl_correctness.txt
+results/opencl_dataset_initial.csv
+results/opencl_dataset_initial.txt
+results/opencl_device_test.txt
+results/opencl_environment.txt
+results/opencl_grouped_initial.txt
+results/opencl_initial_test.txt
+results/opencl_large.json
+results/opencl_medium.json
+results/opencl_optimized_correctness.txt
+results/opencl_optimized_initial.txt
+results/opencl_original_initial.txt
+results/opencl_sha256_optimized_validation.txt
+results/opencl_sha256_validation.txt
+results/opencl_small.json
+results/opencl_tuning_log.txt
+results/opencl_tuning_manifest.json
+results/opencl_tuning_raw.csv
+results/opencl_tuning_summary.csv
+results/opencl_tuning_summary.txt
+results/openmp_dynamic_benchmark.txt
+results/openmp_initial_test.txt
+results/openmp_raw.csv
+results/openmp_static_benchmark.txt
+results/openmp_summary.csv
+results/plot_generation.txt
+results/project_inventory.txt
+results/reference_large.json
+results/reference_medium.json
+results/reference_shuffled.json
+results/reference_small.json
+results/seq_benchmark.txt
+results/sha256_validation.txt
+results/shuffled_dataset_info.txt
+results/verify_baseline.txt
+results/verify_benchmark_log.txt
+results/verify_changes.txt
+results/verify_parallel_baseline.txt
+results/verify_parallel_changes.txt
+results/verify_raw.csv
+results/verify_summary.csv
+results/verify_summary.txt
+=== PLOTS ===
+results/plots/01_execution_time.pdf
+results/plots/01_execution_time.png
+results/plots/02_speedup_large.pdf
+results/plots/02_speedup_large.png
+results/plots/02_speedup_medium.pdf
+results/plots/02_speedup_medium.png
+results/plots/02_speedup_mixed.pdf
+results/plots/02_speedup_mixed.png
+results/plots/02_speedup_small.pdf
+results/plots/02_speedup_small.png
+results/plots/03_efficiency.pdf
+results/plots/03_efficiency.png
+results/plots/04_throughput.pdf
+results/plots/04_throughput.png
+results/plots/05_grouping.pdf
+results/plots/05_grouping.png
+results/plots/06_opencl_local_size.pdf
+results/plots/06_opencl_local_size.png
+results/plots/07_opencl_batch_size.pdf
+results/plots/07_opencl_batch_size.png
+results/plots/08_verification_time.pdf
+results/plots/08_verification_time.png
+=== PROJECT FILES ===
+-rw-r--r-- 1 weronika weronika 1.7K Nov 28 21:29 CMakeLists.txt
+-rw-r--r-- 1 weronika weronika 6.0K Nov 28 22:37 README.md
+=== DIRECTORY SIZES ===
+132K	src
+80K	scripts
+652M	datasets
+12M	results
+4.6M	build
+11M	tests
